@@ -1,0 +1,155 @@
+export const metadata = {
+  title: "Lash Extensions in Atlanta | Innovant Beauty by Dani",
+  description:
+    "Elegant, voluminous lash extensions for a striking look with comfort and precision in Atlanta.",
+};
+
+export default function LashExtensionsPage() {
+  const PHONE = "+19547163043";
+  const INSTAGRAM = "https://instagram.com/SEU_INSTAGRAM";
+  const EMAILS = ["dani@innovantbeauty.com", "contact@innovantbeauty.com"];
+
+  const menu = [
+    { name: "Classic Set", note: "Natural look, one extension per lash", price: "Starting at $$" },
+    { name: "Hybrid Set", note: "Blend of classic + volume", price: "Starting at $$" },
+    { name: "Volume Set", note: "Full, dramatic look", price: "Starting at $$" },
+    { name: "Mega Volume", note: "Maximum density & glam", price: "Starting at $$" },
+    { name: "Refills (2-3 weeks)", note: "Keep your lashes fresh", price: "Starting at $$" },
+  ];
+
+  const faqs = [
+    { q: "How long do lash extensions last?", a: "Typically 2–3 weeks before needing a refill, depending on your natural lash cycle." },
+    { q: "Can I shower or swim with them?", a: "Yes, after the first 24h. Always avoid oil-based products to prolong retention." },
+    { q: "Does the application hurt?", a: "Not at all! It's a relaxing process and many clients nap during the session." },
+    { q: "Will it damage my natural lashes?", a: "No. When applied properly, your natural lashes remain healthy and strong." },
+  ];
+
+  return (
+    <>
+      <div className="pt-16 bg-white" />
+      <nav className="max-w-6xl mx-auto px-4 py-3 text-sm text-gray-500">
+        <a href="/" className="hover:text-gray-800">Home</a>
+        <span className="mx-2">/</span>
+        <span className="text-gray-800 font-medium">Lash Extensions</span>
+      </nav>
+
+      {/* Hero */}
+      <section
+        className="relative h-[60vh] md:h-[70vh] flex items-center justify-center bg-cover bg-center"
+        style={{ backgroundImage: "url('/images/lashes.jpg')" }}
+      >
+        <div className="absolute inset-0 bg-black/50" />
+        <div className="relative z-10 text-center px-4">
+          <p className="font-serif italic text-pink-300 text-2xl md:text-3xl mb-3">
+            Wake up flawless, every day.
+          </p>
+          <h1 className="text-white font-serif text-4xl md:text-6xl leading-tight drop-shadow">
+            Lash Extensions in Atlanta
+          </h1>
+          <p className="mt-5 text-white/90 max-w-2xl mx-auto text-lg">
+            Customized sets for a natural or dramatic look – always lightweight and comfortable.
+          </p>
+          <div className="mt-8 flex gap-4 justify-center">
+            <a href={`tel:${PHONE}`} className="px-6 py-3 bg-pink-500 text-white rounded-lg shadow hover:bg-pink-600">Call Now</a>
+            <a href={`sms:${PHONE}`} className="px-6 py-3 border-2 border-white text-white rounded-lg hover:bg-white hover:text-pink-600">Text Us</a>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 className="text-3xl md:text-4xl font-serif text-gray-900 mb-6">
+              Why Choose Dani for Lash Extensions
+            </h2>
+            <ul className="space-y-4 text-gray-700">
+              <li>• Customized styles: classic, hybrid, volume, mega</li>
+              <li>• Lightweight, safe, damage-free application</li>
+              <li>• Long retention with premium adhesives</li>
+              <li>• Relaxing, comfortable sessions</li>
+              <li>• Aftercare tips to keep lashes looking fresh</li>
+            </ul>
+            <div className="mt-8 flex gap-4">
+              <a href={`tel:${PHONE}`} className="px-6 py-3 bg-pink-500 text-white rounded-lg shadow hover:bg-pink-600">
+                Book by Phone
+              </a>
+              <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" className="px-6 py-3 border rounded-lg text-gray-700 hover:bg-gray-50">
+                Instagram DM
+              </a>
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-4">
+            <img src="/images/lashes.jpg" alt="Lash extensions" className="h-56 w-full object-cover rounded-xl shadow" />
+            <img src="/images/result1.jpg" alt="Lash result" className="h-56 w-full object-cover rounded-xl shadow" />
+            <img src="/images/result2.jpg" alt="Lash result" className="h-56 w-full object-cover rounded-xl shadow col-span-2" />
+          </div>
+        </div>
+      </section>
+
+      {/* Menu */}
+      <section className="py-16 bg-rose-50">
+        <div className="max-w-6xl mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-serif text-center mb-10">Lash Menu</h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            {menu.map((item, i) => (
+              <div key={i} className="bg-white rounded-xl shadow-sm border p-5 flex items-start justify-between">
+                <div>
+                  <h3 className="font-semibold text-gray-900">{item.name}</h3>
+                  <p className="text-sm text-gray-600 mt-1">{item.note}</p>
+                </div>
+                <span className="text-pink-600 font-medium text-sm">{item.price}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Prep & Aftercare */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10">
+          <div>
+            <h3 className="text-2xl font-serif mb-4">Before Your Appointment</h3>
+            <ul className="space-y-3 text-gray-700">
+              <li>• Arrive with clean, makeup-free eyes</li>
+              <li>• Avoid caffeine to help stay relaxed</li>
+              <li>• Don’t curl or perm lashes before your appointment</li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-2xl font-serif mb-4">Aftercare</h3>
+            <ul className="space-y-3 text-gray-700">
+              <li>• Avoid water and steam for 24h</li>
+              <li>• Use only oil-free cleansers</li>
+              <li>• No pulling or rubbing your lashes</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQs */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-3xl mx-auto px-4">
+          <h2 className="text-3xl font-serif text-center mb-8">FAQs</h2>
+          {faqs.map((f, i) => (
+            <details key={i} className="bg-white border rounded-lg p-4 mb-3">
+              <summary className="cursor-pointer font-medium text-gray-900">{f.q}</summary>
+              <p className="mt-2 text-gray-700">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="py-16 bg-gradient-to-r from-pink-500 to-rose-500 text-white text-center">
+        <h3 className="text-3xl md:text-4xl font-serif mb-3">Ready to wake up with perfect lashes?</h3>
+        <p className="mb-8 text-white/90">Book your Lash Extension appointment with Dani today.</p>
+        <div className="flex gap-4 justify-center">
+          <a href={`tel:${PHONE}`} className="px-6 py-3 bg-white text-pink-600 rounded-lg shadow hover:bg-gray-100">Call</a>
+          <a href={`sms:${PHONE}`} className="px-6 py-3 border-2 border-white rounded-lg text-white hover:bg-white hover:text-pink-600">Text</a>
+          <a href={`mailto:${EMAILS[0]}`} className="px-6 py-3 border-2 border-white rounded-lg text-white hover:bg-white hover:text-pink-600">Email</a>
+        </div>
+      </section>
+    </>
+  );
+}
